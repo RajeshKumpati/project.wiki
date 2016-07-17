@@ -3,6 +3,8 @@
 
 - Give meaningful variable names
 - Your code must be readable and understandable by other developers
+- Make sure your code is properly indented
+- Every file should end with a new line
 
 ##Comments
 
@@ -17,5 +19,3 @@ Use `-` as deliminator rather `_` underscore
 
 ###JavaScript
 Use camelCase for variable names rather snake_case
-
-  
