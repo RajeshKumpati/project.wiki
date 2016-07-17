@@ -13,9 +13,9 @@ Which means don't explain what the code will do in comments, if you are doing so
 ##Variable naming
 
 ###SASS
-use `-` as deliminator rather `_` underscore
+Use `-` as deliminator rather `_` underscore
 
 ###JavaScript
-use camelCase for variable names rather snake_case
+Use camelCase for variable names rather snake_case
 
   
