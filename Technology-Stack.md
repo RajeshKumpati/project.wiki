@@ -12,6 +12,6 @@ Webpack
 ##JavaScript version
 ES6 ?
 
-##unit testing
+##Unit testing
 mocha and code
 
