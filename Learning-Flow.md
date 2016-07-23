@@ -1,0 +1,13 @@
+- Git
+- Gulp
+- JavaScript
+  - Functions
+  - Unit testing functions
+  - DOM
+  - Inheritance
+  - Complex programs in JavaScript
+- SASS
+- Bootstrap and Materialize
+- AngularJs
+- Webpack
+- ES6
